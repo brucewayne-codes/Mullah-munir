@@ -1,2 +1,1 @@
-# Mullah-munir
-Mohmadullah Rosogullah
+#p
